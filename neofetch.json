@@ -1,6 +1,7 @@
 {
+  "image": "https://raw.githubusercontent.com/Dreamer0iQ/Dreamer0iQ/main/yoshi.png",
   "coloredImage": true,
-  "removeBackground": true,
+  "removeBackground": false,
   "imageScale": 1,
   "sections": [
     {
