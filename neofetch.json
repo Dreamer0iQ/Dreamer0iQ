@@ -1,0 +1,33 @@
+{
+  "coloredImage": true,
+  "removeBackground": true,
+  "imageScale": 1,
+  "sections": [
+    {
+      "title": "{{username}}@github",
+      "fields": [
+        { "key": "Name", "value": "{{name}}" },
+        { "key": "OS", "value": "macOS" },
+        { "key": "Created", "value": "{{created}}" },
+        { "key": "Uptime", "value": "{{uptime}}" }
+      ]
+    },
+    {
+      "fields": [
+        { "key": "Languages", "value": "{{languages}}" },
+        { "key": "Website", "value": "https://github.com/{{username}}" }
+      ]
+    },
+    {
+      "title": "- GitHub Stats",
+      "fields": [
+        { "key": "Repos", "value": "{{repos}}" },
+        { "key": "Issues", "value": "{{issues}}" },
+        { "key": "Pull Requests", "value": "{{prs}}" }
+      ]
+    }
+  ],
+  "stats": {
+    "enabled": false
+  }
+}
