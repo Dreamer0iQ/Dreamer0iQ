@@ -35,7 +35,7 @@ text, tspan { white-space: pre; }
 <tspan x="415" y="118" class="cc">. </tspan><tspan class="key">Name</tspan>:<tspan class="cc"> .......................................... </tspan><tspan class="value">Artem</tspan>
 <tspan x="415" y="144" class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ............................................ </tspan><tspan class="value">macOS</tspan>
 <tspan x="415" y="170" class="cc">. </tspan><tspan class="key">Created</tspan>:<tspan class="cc"> .................................. </tspan><tspan class="value">2020-07-03</tspan>
-<tspan x="415" y="196" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">6 years, 5 months, 22 days</tspan>
+<tspan x="415" y="196" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">6 years, 5 months, 23 days</tspan>
 <tspan x="415" y="222" class="cc">. </tspan>
 <tspan x="415" y="248" class="cc">. </tspan><tspan class="key">Languages</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">Go, TypeScript, C++, Python</tspan>
 <tspan x="415" y="274" class="cc">. </tspan><tspan class="key">Website</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">https://github.com/Dreamer0iQ</tspan>
@@ -43,6 +43,6 @@ text, tspan { white-space: pre; }
 <tspan x="415" y="330">- GitHub Stats</tspan><tspan> —————————————————————————————————————————</tspan>
 <tspan x="415" y="364" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> ............................................. </tspan><tspan class="value">8</tspan>
 <tspan x="415" y="390" class="cc">. </tspan><tspan class="key">Issues</tspan>:<tspan class="cc"> ............................................ </tspan><tspan class="value">1</tspan>
-<tspan x="415" y="416" class="cc">. </tspan><tspan class="key">Pull Requests</tspan>:<tspan class="cc"> .................................... </tspan><tspan class="value">22</tspan>
+<tspan x="415" y="416" class="cc">. </tspan><tspan class="key">Pull Requests</tspan>:<tspan class="cc"> .................................... </tspan><tspan class="value">23</tspan>
 </text>
 </svg>
