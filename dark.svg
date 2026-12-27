@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" font-family="Consolas,Monaco,monospace" width="985px" height="510px" font-size="15.5px">
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Consolas,Monaco,monospace" width="985px" height="510px" viewBox="0 0 985 510" font-size="15.5px">
 <style>
 .key { fill: #ffa657; }
 .value { fill: #a5d6ff; }

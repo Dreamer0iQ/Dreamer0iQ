@@ -202,7 +202,7 @@ def build_svg(data: dict, theme: str) -> str:
 
     ascii_block = make_ascii_tspans(AVATAR_PATH, theme)
     return f"""<?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" font-family="Consolas,Monaco,monospace" width="{width}px" height="{height}px" font-size="15.5px">
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Consolas,Monaco,monospace" width="{width}px" height="{height}px" viewBox="0 0 {width} {height}" font-size="15.5px">
 <style>
 .key {{ fill: {c['key']}; }}
 .value {{ fill: {c['value']}; }}
