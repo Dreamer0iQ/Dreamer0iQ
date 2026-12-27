@@ -43,3 +43,9 @@ jobs:
           git add dark.svg light.svg
           git commit -m "Update profile card"
           git push
+
+      - name: Purge jsDelivr cache
+        if: success()
+        run: |
+          curl -sf "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/dark.svg" > /dev/null || true
+          curl -sf "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/light.svg" > /dev/null || true
